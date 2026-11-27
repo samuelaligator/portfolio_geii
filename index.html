@@ -1,0 +1,502 @@
+<!DOCTYPE html><html class="dark scroll-smooth" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport"><meta name="robots" content="noindex, nofollow">
+<meta name="googlebot" content="noindex, nofollow">
+<title>Samuel Walet — BUT GEII | Portfolio</title>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<style>
+    @layer base {
+      html, body {
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        overscroll-behavior: none;
+      }
+    }
+    ::-webkit-scrollbar {
+      display: none;
+    }
+    .carousel-slide {
+      display: none;
+      transition: opacity 0.3s ease;
+    }
+    .carousel-slide.active {
+      display: block;
+    }
+  </style>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "surface-variant": "#31353c",
+            "surface-tint": "#dec800",
+            "surface": "#10141a",
+            "on-surface-variant": "#cdc7aa",
+            "primary-container": "#fde400",
+            "on-primary-container": "#716500",
+            "on-background": "#dfe2eb",
+            "surface-container-low": "#181c22",
+            "primary": "#ffffff",
+            "secondary": "#ffb95f",
+            "outline-variant": "#4b4731",
+            "surface-container-high": "#262a31",
+            "surface-container": "#1c2026",
+            "surface-container-highest": "#31353c",
+            "on-surface": "#dfe2eb",
+            "surface-container-lowest": "#0a0e14",
+            "background": "#10141a",
+            "outline": "#979177"
+          },
+          fontFamily: {
+            "headline-xl": ["Space Grotesk", "sans-serif"],
+            "headline-lg": ["Space Grotesk", "sans-serif"],
+            "headline-md": ["Space Grotesk", "sans-serif"],
+            "headline-sm": ["Space Grotesk", "sans-serif"],
+            "body-lg": ["Space Grotesk", "sans-serif"],
+            "body-md": ["Space Grotesk", "sans-serif"],
+            "body-sm": ["Space Grotesk", "sans-serif"],
+            "label-lg": ["JetBrains Mono", "monospace"],
+            "label-md": ["JetBrains Mono", "monospace"],
+            "label-sm": ["JetBrains Mono", "monospace"],
+            "code-block": ["JetBrains Mono", "monospace"]
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-background font-body-md text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-container min-h-screen flex flex-col justify-between">
+<!-- 1. En-tête (Header Minimaliste) -->
+<header class="fixed top-0 left-0 w-full z-50 bg-surface/90 backdrop-blur-md border-b border-primary-container/20">
+<div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between gap-4">
+<a class="flex items-center gap-3 group" href="#">
+<!-- Logo électrique jaune discret -->
+<div class="w-9 h-9 rounded bg-surface-container border border-primary-container/40 flex items-center justify-center text-primary-container group-hover:border-primary-container transition-colors shadow-[0_0_12px_rgba(253,228,0,0.15)]">
+<span class="material-symbols-outlined text-[20px]">electric_bolt</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-md font-bold text-primary tracking-tight text-lg sm:text-xl leading-tight">Samuel Walet</span>
+<span class="font-label-sm text-xs text-primary-container font-medium tracking-wide">BUT GEII — IUT de Lille</span>
+</div>
+</a>
+<!-- Navigation & Badge -->
+<div class="flex items-center gap-6">
+<nav class="hidden md:flex items-center gap-6 font-label-md text-sm text-on-surface-variant">
+<a class="hover:text-primary-container transition-colors" href="#projet">Projet</a>
+<a class="hover:text-primary-container transition-colors" href="#competences">Compétences</a>
+<a class="hover:text-primary-container transition-colors" href="https://github.com/samuelaligator" rel="noopener noreferrer" target="_blank">GitHub</a>
+<a class="hover:text-primary-container transition-colors" href="https://makerworld.com/fr/@samuel_3d/upload" rel="noopener noreferrer" target="_blank">MakerWorld</a>
+<a class="hover:text-primary-container transition-colors" href="#contact">Contact</a>
+</nav>
+<!-- Badge Disponibilité en alternance -->
+<div class="inline-flex items-center gap-2 px-3 py-1.5 bg-surface-container border border-primary-container/40 rounded text-xs font-label-sm text-primary-container shadow-[0_0_10px_rgba(253,228,0,0.1)]">
+<span class="w-2 h-2 rounded-full bg-primary-container animate-pulse"></span>
+<span>Disponible en alternance</span>
+</div>
+</div>
+</div>
+<!-- Piste de circuit imprimé discrète -->
+<div class="w-full h-[1px] bg-gradient-to-r from-transparent via-primary-container/30 to-transparent"></div>
+</header>
+<main class="w-full pt-28 pb-20 flex-1">
+<!-- 2. Hero Minimaliste -->
+<section class="max-w-6xl mx-auto px-6 py-12 md:py-20 flex flex-col gap-6">
+<div class="flex flex-col gap-3 max-w-3xl">
+<div class="inline-flex items-center gap-2 text-primary-container font-label-sm text-xs uppercase tracking-widest">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span>
+          Portfolio Technique
+        </div>
+<h1 class="text-4xl sm:text-6xl font-bold font-headline-xl text-primary tracking-tight">
+          Samuel Walet
+        </h1>
+<p class="text-xl sm:text-2xl text-primary-container font-headline-sm font-medium">
+          Étudiant en BUT Génie Électrique &amp; Informatique Industrielle à l'IUT de Lille
+        </p>
+<p class="text-base sm:text-lg text-on-surface-variant font-body-lg leading-relaxed pt-2">
+          Passionné d'électronique, de programmation, j'aime concevoir et prototyper des projets de A à Z.
+        </p>
+</div>
+<!-- Boutons d'action rapides et nets -->
+<div class="flex flex-wrap items-center gap-3 pt-4">
+<a class="inline-flex items-center gap-2 px-5 py-3 bg-primary-container text-on-primary-container font-label-md text-sm font-bold uppercase tracking-wider rounded hover:shadow-[0_0_20px_rgba(253,228,0,0.35)] transition-all" href="#projet">
+<span class="material-symbols-outlined text-[18px]">memory</span>
+          Voir le projet réveil
+        </a>
+<a class="inline-flex items-center gap-2 px-4 py-3 bg-surface-container border border-outline-variant/40 hover:border-primary-container text-on-surface hover:text-primary-container font-label-md text-sm rounded transition-all" href="https://github.com/samuelaligator" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">code</span>
+          GitHub (@samuelaligator)
+        </a>
+
+<a class="inline-flex items-center gap-2 px-4 py-3 bg-surface-container border border-outline-variant/40 hover:border-primary-container text-on-surface hover:text-primary-container font-label-md text-sm rounded transition-all" href="mailto:samuel.walet.etu@univ-lille.fr">
+<span class="material-symbols-outlined text-[18px]">badge</span>
+          Contact Alternance
+        </a>
+</div>
+</section>
+<!-- Séparateur ligne façon piste de circuit imprimé sobre -->
+<div class="max-w-6xl mx-auto px-6 py-6">
+<div class="w-full flex items-center gap-3">
+<div class="h-[1px] flex-1 bg-gradient-to-r from-transparent via-primary-container/30 to-primary-container/50"></div>
+<div class="w-1.5 h-1.5 rounded-full bg-primary-container"></div>
+<div class="h-[1px] flex-1 bg-gradient-to-r from-primary-container/50 via-primary-container/30 to-transparent"></div>
+</div>
+</div>
+<!-- 3. Projet Principal : Réveil Numérique Raspberry Pi -->
+<section class="max-w-6xl mx-auto px-6 py-12 flex flex-col gap-8" id="projet">
+<div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-3 border-b border-outline-variant/30 pb-4">
+<div>
+<span class="text-xs font-label-sm uppercase tracking-wider text-primary-container font-semibold">Projet Récent</span>
+<h2 class="text-2xl sm:text-3xl font-headline-lg font-bold text-primary pt-1">
+            Création d'un réveil numérique en C++ avec Raspberry Pi <span class="text-primary-container font-code-block font-normal text-xl sm:text-2xl">(`libgpiod`)</span>
+</h2>
+</div>
+<a class="inline-flex items-center gap-1.5 text-xs font-label-sm text-primary-container hover:underline self-start sm:self-auto" href="https://github.com/samuelaligator/alarm_clock_rpi" rel="noopener noreferrer" target="_blank">
+<span>Ouvrir sur GitHub</span>
+<span class="material-symbols-outlined text-[14px]">arrow_outward</span>
+</a>
+</div>
+<!-- Présentation en 2 colonnes : Carrousel Média Interactif à Gauche / Architecture & Compétences à Droite -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<!-- COLONNE GAUCHE : Carrousel / Slider Média moderne interactif -->
+<div class="lg:col-span-6 flex flex-col gap-4">
+<!-- Onglets de sélection du carrousel -->
+<div class="flex items-center justify-between border-b border-outline-variant/30 pb-2">
+<div class="flex items-center gap-2">
+<button class="carousel-tab px-3 py-1.5 rounded font-label-sm text-xs font-medium border border-primary-container bg-primary-container/10 text-primary-container transition-all flex items-center gap-1.5" id="tab-0" onclick="setSlide(0)">
+<span class="material-symbols-outlined text-[15px]">photo_camera</span>
+                Banc d'essai réel
+              </button>
+<button class="carousel-tab px-3 py-1.5 rounded font-label-sm text-xs font-medium border border-outline-variant/30 bg-surface-container text-on-surface-variant hover:text-primary hover:border-outline transition-all flex items-center gap-1.5" id="tab-1" onclick="setSlide(1)">
+<span class="material-symbols-outlined text-[15px]">play_circle</span>
+                Démo vidéo
+              </button>
+
+</div>
+<!-- Contrôles flèches -->
+<div class="flex items-center gap-1">
+<button aria-label="Slide précédente" class="w-8 h-8 rounded bg-surface-container border border-outline-variant/40 hover:border-primary-container text-on-surface hover:text-primary-container flex items-center justify-center transition-colors" onclick="prevSlide()" title="Précédent">
+<span class="material-symbols-outlined text-[18px]">chevron_left</span>
+</button>
+<button aria-label="Slide suivante" class="w-8 h-8 rounded bg-surface-container border border-outline-variant/40 hover:border-primary-container text-on-surface hover:text-primary-container flex items-center justify-center transition-colors" onclick="nextSlide()" title="Suivant">
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- Zone du carrousel -->
+<div class="relative w-full rounded-lg overflow-hidden border border-outline-variant/40 bg-surface-container aspect-[4/3] flex items-center justify-center group">
+<!-- Slide 1 : Véritable photo breadboard de Samuel Walet https://lh3.googleusercontent.com/aida-public/AB6AXuAus4QCTEODjOuioLT_Si52PKnmz9iRml7hImMwuTQO0LNt597N-rGgoD-sdiLnmpkfWbqIu9g4lEqMsLMqJs844yyBd09DvidHiqo75-a37IJIa1fX52SR4F0AvKinavLRSGplkKQMte0azTBAf21X3f7SEgaga0-dqpzCZ7VYMdMxFA6YHihYL6RoMts9sqJYqg66xO5WCPMsMXwBjbk1GWyYHa45hpI9BML3b4D0OEpxmDtqIVu0 -->
+<div class="carousel-slide active w-full h-full relative" id="slide-0">
+<img alt="Prototype réel de réveil numérique sur breadboard avec afficheur 7 segments et Raspberry Pi par Samuel Walet" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500" src="photo.webp">
+<div class="absolute bottom-3 left-3 right-3 bg-surface-container-lowest/85 backdrop-blur-md px-3 py-2 rounded border border-outline-variant/40 text-xs font-label-sm text-on-surface flex items-center justify-between">
+<span class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                  Photo banc d'essai réel (breadboard + Pi)
+                </span>
+<span class="text-primary-container font-mono text-[11px]">1 / 2</span>
+</div>
+</div>
+<!-- Slide 2 : Démo Vidéo en fonctionnement -->
+<div class="carousel-slide w-full h-full relative bg-surface-container-low" id="slide-1">
+<video id="demo-video" class="w-full h-full object-cover" src="réveil.webm" controls muted loop playsinline preload="metadata" aria-label="Démo vidéo du réveil numérique en fonctionnement">
+  Votre navigateur ne supporte pas la lecture de vidéos.
+</video>
+<div class="absolute top-3 left-3 right-3 bg-surface-container-lowest/85 backdrop-blur-md px-3 py-2 rounded border border-outline-variant/40 text-xs font-label-sm text-on-surface flex items-center justify-between pointer-events-none">
+<span class="flex items-center gap-2 text-primary-container">
+<span class="material-symbols-outlined text-[14px]">videocam</span>
+                  Démo vidéo en fonctionnement
+                </span>
+<span class="text-primary-container font-mono text-[11px]">2 / 2</span>
+</div>
+</div>
+<!-- Slide 3 : Vue globale haute définition https://lh3.googleusercontent.com/aida/ALJJyrAKWMXsK6kWOOWbnS1TUjFPyG92AqIzN3b0XaVDgl9TivEefm8_TIhh2OvR-9s7v5E1tkAkZDqhJ6mpkur6Ur2FNVzjcTWj67OJ8JP7YPHVEos_H32Mct5jCRJUokrvTF-GQSv20q_TZCzKujRCVn1CfPlUdqgvLlkPZ1akNJIOxvWvXRdCnOUA2LaCdUN2kdommUZGQ6Oj80xweqBt9GT1bMAIcNnrl_9oMCpndmFw -->
+
+</div>
+<!-- Légende dynamique & indicateurs puces -->
+<div class="flex items-center justify-between px-1">
+<p class="font-label-sm text-xs text-on-surface-variant flex items-center gap-2" id="carousel-caption">
+<span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+              Prototype opérationnel sur breadboard avec afficheur 7 segments et Raspberry Pi.
+            </p>
+<div class="flex items-center gap-1.5 shrink-0 ml-4">
+<button aria-label="Aller à la slide 1" class="carousel-dot w-2.5 h-2.5 rounded-full bg-primary-container transition-all" id="dot-0" onclick="setSlide(0)"></button>
+<button aria-label="Aller à la slide 2" class="carousel-dot w-2 h-2 rounded-full bg-outline-variant/50 hover:bg-primary-container/60 transition-all" id="dot-1" onclick="setSlide(1)"></button>
+
+</div>
+</div>
+<!-- Miniatures cliquables pour navigation rapide -->
+<div class="grid gap-2 pt-1 sm:grid-cols-2">
+<button class="thumb-btn relative rounded overflow-hidden border-2 border-primary-container h-16 bg-surface-container transition-all opacity-100" id="thumb-0" onclick="setSlide(0)">
+<img alt="Miniature photo réelle" class="w-full h-full object-cover" src="photo.webp">
+<span class="absolute bottom-0 inset-x-0 bg-surface-container-lowest/80 text-[10px] font-label-sm py-0.5 text-center text-primary-container">Photo réelle</span>
+</button>
+<button class="thumb-btn relative rounded overflow-hidden border border-outline-variant/40 hover:border-primary-container h-16 bg-surface-container flex flex-col items-center justify-center gap-0.5 transition-all opacity-60" id="thumb-1" onclick="setSlide(1)">
+<span class="material-symbols-outlined text-[20px] text-primary-container">play_circle</span>
+<span class="text-[10px] font-label-sm text-on-surface">Démo Vidéo</span>
+</button>
+
+</div>
+</div>
+<!-- COLONNE DROITE : Comment est fait le projet & Compétences mobilisées -->
+<div class="lg:col-span-6 flex flex-col gap-6">
+<!-- 1. Architecture & Fonctionnement -->
+<div class="flex flex-col gap-3">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container text-[20px]">account_tree</span>
+<h3 class="font-headline-sm font-bold text-primary text-base sm:text-lg">Comment est fait le projet &amp; Architecture</h3>
+</div>
+<div class="space-y-3">
+<!-- Point 1 : Multiplexage & 74HC595 -->
+<div class="p-3.5 bg-surface-container rounded border border-outline-variant/30 flex items-start gap-3 hover:border-primary-container/50 transition-colors">
+<span class="material-symbols-outlined text-primary-container text-[20px] shrink-0 mt-0.5">grid_view</span>
+<div>
+<h4 class="font-semibold text-primary text-sm font-headline-sm">Multiplexage &amp; Registre à décalage 74HC595</h4>
+<p class="text-xs text-on-surface-variant mt-1 leading-relaxed">
+                    Multiplexage temporel haute fréquence de l'afficheur 4 chiffres 7 segments via le registre à décalage 8-bit 74HC595, permettant d'économiser considérablement les broches GPIO du Raspberry Pi tout en éliminant tout scintillement visible.
+                  </p>
+</div>
+</div>
+<!-- Point 2 : C++ libgpiod -->
+<div class="p-3.5 bg-surface-container rounded border border-outline-variant/30 flex items-start gap-3 hover:border-primary-container/50 transition-colors">
+<span class="material-symbols-outlined text-primary-container text-[20px] shrink-0 mt-0.5">terminal</span>
+<div>
+<h4 class="font-semibold text-primary text-sm font-headline-sm">Pilotage C++ natif avec Linux <span class="font-code-block text-primary-container">libgpiod</span></h4>
+<p class="text-xs text-on-surface-variant mt-1 leading-relaxed">
+                    Contrôle bas niveau direct via la bibliothèque moderne du noyau Linux <code class="text-primary-container font-mono text-[11px]">libgpiod</code> (zéro surcouche, accès caractère direct au sous-système GPIO pour une réactivité temps réel optimale).
+                  </p>
+</div>
+</div>
+<!-- Point 3 : FSM boutons & alarme -->
+
+</div>
+</div>
+<!-- 2. Compétences mobilisées -->
+<div class="p-4 bg-surface-container-low rounded border border-outline-variant/30 flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-xs text-primary-container uppercase font-semibold flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[15px]">verified</span>
+                Compétences mobilisées sur ce projet
+              </span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5"><div class="p-2.5 bg-surface-container rounded border border-outline-variant/30 flex items-start gap-2">
+<span class="material-symbols-outlined text-primary-container text-[16px] shrink-0 mt-0.5">code_blocks</span>
+<div>
+<span class="text-xs font-semibold text-primary block">Programmation en C++</span>
+<span class="text-[11px] text-on-surface-variant">Écriture du code de gestion du réveil et de l'affichage.</span>
+</div>
+</div>
+<div class="p-2.5 bg-surface-container rounded border border-outline-variant/30 flex items-start gap-2">
+<span class="material-symbols-outlined text-primary-container text-[16px] shrink-0 mt-0.5">sync_alt</span>
+<div>
+<span class="text-xs font-semibold text-primary block">Composants &amp; Électronique numérique</span>
+<span class="text-[11px] text-on-surface-variant">Utilisation du registre à décalage et câblage de l'afficheur.</span>
+</div>
+</div>
+<div class="p-2.5 bg-surface-container rounded border border-outline-variant/30 flex items-start gap-2">
+<span class="material-symbols-outlined text-primary-container text-[16px] shrink-0 mt-0.5">developer_board</span>
+<div>
+<span class="text-xs font-semibold text-primary block">Prototypage &amp; Câblage sur breadboard</span>
+<span class="text-[11px] text-on-surface-variant">Réalisation du montage électronique et raccordement des composants.</span>
+</div>
+</div>
+<div class="p-2.5 bg-surface-container rounded border border-outline-variant/30 flex items-start gap-2">
+<span class="material-symbols-outlined text-primary-container text-[16px] shrink-0 mt-0.5">troubleshoot</span>
+<div>
+<span class="text-xs font-semibold text-primary block">Tests et mise au point</span>
+<span class="text-[11px] text-on-surface-variant">Vérification des signaux et validation du bon fonctionnement du réveil.</span>
+</div>
+</div></div>
+</div>
+<!-- Bouton GitHub Projet -->
+<div class="flex items-center gap-3 pt-1">
+<a class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 bg-primary-container text-on-primary-container font-label-md text-sm font-bold uppercase tracking-wider rounded hover:shadow-[0_0_20px_rgba(253,228,0,0.35)] transition-all" href="https://github.com/samuelaligator/alarm_clock_rpi" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">code</span>
+              Consulter le code source du réveil sur GitHub
+              <span class="material-symbols-outlined text-[16px]">arrow_outward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Séparateur sobre -->
+<div class="max-w-6xl mx-auto px-6 py-6">
+<div class="w-full flex items-center gap-3">
+<div class="h-[1px] flex-1 bg-gradient-to-r from-transparent via-primary-container/30 to-primary-container/50"></div>
+<div class="w-1.5 h-1.5 rounded-full bg-primary-container"></div>
+<div class="h-[1px] flex-1 bg-gradient-to-r from-primary-container/50 via-primary-container/30 to-transparent"></div>
+</div>
+</div>
+<!-- 4. Compétences Clés (Habilitation B1V, Impression 3D MakerWorld @samuel_3d, Électronique/GEII) -->
+<section class="max-w-6xl mx-auto px-6 py-12 flex flex-col gap-8" id="competences">
+<div>
+<span class="text-xs font-label-sm uppercase tracking-wider text-primary-container font-semibold">Savoir-faire</span>
+<h2 class="text-2xl sm:text-3xl font-headline-lg font-bold text-primary pt-1">
+          Compétences Clés
+        </h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Carte 1 : Habilitation B1V -->
+<div class="p-6 bg-surface-container border border-outline-variant/40 rounded-lg flex flex-col justify-between hover:border-emerald-400 transition-colors">
+<div class="flex flex-col gap-3">
+<div class="w-10 h-10 rounded bg-emerald-500/10 border border-emerald-500/40 flex items-center justify-center text-emerald-400">
+<span class="material-symbols-outlined text-[22px]">verified_user</span>
+</div>
+<h3 class="text-lg font-headline-sm font-bold text-primary">Habilitation Électrique B1V</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">
+              Sécurité électrique basse tension, consignation, vérification d'absence de tension (VAT) et respect rigoureux des normes de sécurité en atelier et laboratoire.
+            </p>
+</div>
+<div class="pt-5 mt-4 border-t border-outline-variant/30 flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+<span class="font-label-sm text-xs text-emerald-400 font-medium">Habilitation active</span>
+</div>
+</div>
+<!-- Carte 2 : Conception & Impression 3D -->
+<div class="p-6 bg-surface-container border border-outline-variant/40 rounded-lg flex flex-col justify-between hover:border-primary-container transition-colors">
+<div class="flex flex-col gap-3">
+<div class="w-10 h-10 rounded bg-primary-container/10 border border-primary-container/40 flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[22px]">view_in_ar</span>
+</div>
+<h3 class="text-lg font-headline-sm font-bold text-primary">Conception &amp; Impression 3D</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">
+              Modélisation de pièces mécaniques et boîtiers pour prototypes électroniques. Partage actif de modèles et profils d'impression sur MakerWorld.
+            </p>
+</div>
+<div class="pt-5 mt-4 border-t border-outline-variant/30">
+<a class="font-label-sm text-xs text-primary-container hover:underline inline-flex items-center gap-1" href="https://makerworld.com/fr/@samuel_3d/upload" rel="noopener noreferrer" target="_blank">
+              Profil MakerWorld @samuel_3d
+              <span class="material-symbols-outlined text-[13px]">arrow_outward</span>
+</a>
+</div>
+</div>
+<!-- Carte 3 : Électronique & Informatique Industrielle (BUT GEII) -->
+<div class="p-6 bg-surface-container border border-outline-variant/40 rounded-lg flex flex-col justify-between hover:border-primary-container transition-colors">
+<div class="flex flex-col gap-3">
+<div class="w-10 h-10 rounded bg-primary-container/10 border border-primary-container/40 flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[22px]">precision_manufacturing</span>
+</div>
+<h3 class="text-lg font-headline-sm font-bold text-primary">Électronique &amp; Informatique Industrielle</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">Programmation en C/C++ sous Linux, conception et routage de cartes électroniques (design de PCB sur KiCad), utilisation des appareils de mesure (oscilloscope, multimètre).</p>
+</div>
+<div class="pt-5 mt-4 border-t border-outline-variant/30 flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+<span class="font-label-sm text-xs text-on-surface font-medium">IUT de Lille — BUT GEII</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Section Contact adaptée pour Alternance -->
+<section class="max-w-6xl mx-auto px-6 py-12" id="contact">
+<div class="p-8 bg-surface-container-low border border-primary-container/40 rounded-lg flex flex-col md:flex-row items-center justify-between gap-6 relative overflow-hidden">
+<div class="absolute -right-12 -top-12 w-48 h-48 bg-primary-container/5 rounded-full blur-2xl pointer-events-none"></div>
+<div class="flex flex-col gap-2 max-w-xl text-center md:text-left">
+<div class="inline-flex items-center gap-2 text-primary-container font-label-sm text-xs uppercase tracking-wider font-semibold justify-center md:justify-start">
+<span class="w-2 h-2 rounded-full bg-primary-container animate-pulse"></span>
+            Disponible en alternance
+          </div>
+<h3 class="text-xl sm:text-2xl font-headline-md font-bold text-primary">Recruter Samuel Walet en alternance</h3>
+<p class="text-sm text-on-surface-variant">À la recherche active d'une alternance en électronique et informatique industrielle. Échangeons sur vos projets techniques et opportunités.</p>
+</div>
+<div class="flex flex-wrap items-center justify-center gap-3 shrink-0"><a class="px-5 py-2.5 bg-primary-container text-on-primary-container font-label-md text-xs font-bold uppercase tracking-wider rounded hover:shadow-[0_0_15px_rgba(253,228,0,0.3)] transition-all flex items-center gap-2" href="mailto:samuel.walet.etu@univ-lille.fr">
+<span class="material-symbols-outlined text-[16px]">mail</span>
+            Contacter pour alternance
+          </a>
+</div>
+</div>
+</section>
+</main>
+<!-- 5. Footer sobre -->
+<footer class="w-full bg-surface-container-lowest border-t border-outline-variant/20 py-8">
+<div class="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-label-sm text-on-surface-variant">
+<div>
+<span class="text-primary font-medium">Samuel Walet</span> — BUT GEII, IUT de Lille.
+      </div>
+<div class="flex flex-wrap items-center justify-center gap-6">
+<a class="inline-flex items-center gap-1.5 text-primary-container hover:underline" href="mailto:samuel.walet.etu@univ-lille.fr">
+<span class="material-symbols-outlined text-[14px]">mail</span>samuel.walet.etu@univ-lille.fr
+        </a>
+<a class="hover:text-primary-container transition-colors" href="https://github.com/samuelaligator" rel="noopener noreferrer" target="_blank">
+          GitHub (@samuelaligator)
+        </a>
+<a class="hover:text-primary-container transition-colors" href="https://makerworld.com/fr/@samuel_3d/upload" rel="noopener noreferrer" target="_blank">
+          MakerWorld (@samuel_3d)
+        </a>
+</div>
+</div>
+</footer>
+<!-- Script interactif du Carrousel -->
+<script>
+    const captions = [
+      "Prototype opérationnel sur breadboard avec afficheur 7 segments et Raspberry Pi.",
+      "Démo vidéo en fonctionnement — affichage dynamique et alarme sonore."
+    ];
+
+    let currentSlide = 0;
+    const totalSlides = 2;
+
+    function setSlide(index) {
+      currentSlide = (index + totalSlides) % totalSlides;
+      
+      // Update slides
+      for (let i = 0; i < totalSlides; i++) {
+        const slide = document.getElementById('slide-' + i);
+        const tab = document.getElementById('tab-' + i);
+        const dot = document.getElementById('dot-' + i);
+        const thumb = document.getElementById('thumb-' + i);
+
+        if (i === currentSlide) {
+          slide.classList.add('active');
+          if (tab) {
+            tab.className = "carousel-tab px-3 py-1.5 rounded font-label-sm text-xs font-medium border border-primary-container bg-primary-container/10 text-primary-container transition-all flex items-center gap-1.5";
+          }
+          if (dot) {
+            dot.className = "carousel-dot w-2.5 h-2.5 rounded-full bg-primary-container transition-all";
+          }
+          if (thumb) {
+            thumb.className = "thumb-btn relative rounded overflow-hidden border-2 border-primary-container h-16 bg-surface-container transition-all opacity-100";
+          }
+        } else {
+          slide.classList.remove('active');
+          if (tab) {
+            tab.className = "carousel-tab px-3 py-1.5 rounded font-label-sm text-xs font-medium border border-outline-variant/30 bg-surface-container text-on-surface-variant hover:text-primary hover:border-outline transition-all " + (i === 2 ? "hidden sm:flex" : "flex") + " items-center gap-1.5";
+          }
+          if (dot) {
+            dot.className = "carousel-dot w-2 h-2 rounded-full bg-outline-variant/50 hover:bg-primary-container/60 transition-all";
+          }
+          if (thumb) {
+            thumb.className = "thumb-btn relative rounded overflow-hidden border border-outline-variant/40 hover:border-primary-container h-16 bg-surface-container transition-all opacity-60";
+          }
+        }
+      }
+
+      // Pause la vidéo quand on quitte sa slide
+      const video = document.getElementById('demo-video');
+      if (video && currentSlide !== 1) video.pause();
+
+      // Update caption
+      const captionEl = document.getElementById('carousel-caption');
+      if (captionEl) {
+        const dotColor = currentSlide === 1 ? 'bg-primary-container' : 'bg-emerald-400';
+        captionEl.innerHTML = `<span class="w-2 h-2 rounded-full ${dotColor}"></span> ${captions[currentSlide]}`;
+      }
+    }
+
+    function nextSlide() {
+      setSlide(currentSlide + 1);
+    }
+
+    function prevSlide() {
+      setSlide(currentSlide - 1);
+    }
+  </script>
+
+
+
+
+</body></html>
